@@ -1,0 +1,16 @@
+{
+  "name": "kyvos-import-test",
+  "owner": {
+    "name": "Kyvos Team"
+  },
+  "metadata": {
+    "description": "Test catalog for debugging the Kyvos plugin import in Grok Build."
+  },
+  "plugins": [
+    {
+      "name": "kyvos",
+      "source": "./kyvos",
+      "description": "Data analysis plugin for the Kyvos analytics platform with SQL query generation, semantic models, and business intelligence workflows"
+    }
+  ]
+}
