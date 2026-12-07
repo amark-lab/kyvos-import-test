@@ -1,15 +1,16 @@
 {
-  "name": "kyvos-import-test",
+  "name": "kyvos-plugins",
   "owner": {
-    "name": "Kyvos Team"
+    "name": "Kyvos Team",
+    "email": "support@kyvos.io"
   },
   "metadata": {
-    "description": "Test catalog for debugging the Kyvos plugin import in Grok Build."
+    "description": "Kyvos data analysis plugins for Cursor: natural-language SQL, semantic models, and business intelligence workflows"
   },
   "plugins": [
     {
-      "name": "kyvos-analytics",
-      "source": "kyvos-analytics",
+      "name": "kyvos",
+      "source": "plugins/kyvos",
       "description": "Data analysis plugin for the Kyvos analytics platform with SQL query generation, semantic models, and business intelligence workflows"
     }
   ]
