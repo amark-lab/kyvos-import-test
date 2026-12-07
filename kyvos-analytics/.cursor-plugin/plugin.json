@@ -1,20 +1,14 @@
 {
   "name": "kyvos-analytics",
-  "version": "1.1.0",
-  "description": "Connect to Kyvos semantic models for AI-powered data querying, anomaly detection, and analytics. Query data using natural language, detect outliers, and explore datasets through Kyvos semantic layers.",
+  "displayName": "Kyvos Analytics",
+  "description": "Connect to Kyvos semantic models for AI-powered data querying, anomaly detection, and analytics.",
   "author": {
-    "name": "Kyvos",
-    "email": "support@kyvos.io"
+    "name": "Kyvos"
   },
-  "license": "Apache-2.0",
-  "homepage": "https://github.com/amark-lab/kyvos-plugins",
-  "repository": "https://github.com/amark-lab/kyvos-plugins",
   "keywords": [
     "data-analysis",
     "sql",
     "analytics",
-    "business-intelligence",
-    "kyvos",
     "semantic-models"
   ]
 }
