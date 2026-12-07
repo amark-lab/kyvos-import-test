@@ -10,5 +10,6 @@
     "sql",
     "analytics",
     "semantic-models"
-  ]
+  ],
+  "logo": "assets/kyvos-icon.png"
 }

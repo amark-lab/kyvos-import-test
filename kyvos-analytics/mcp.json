@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "kyvos-mcp": {
+    "kyvos": {
       "url": "https://mcp.kyvos.cloud/sse"
     }
   }
